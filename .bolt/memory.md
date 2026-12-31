@@ -2,25 +2,28 @@
 
 ## Product intent & audience
 
-- Project is a website called **AJFunded** — likely a prop-trading/funding firm landing site (name suggests trading capital funding; inferred from site title only).
-- Primary deliverable so far: a single static HTML page (`index.html`).
+- **AJFunded** is a prop-trading/funding brand website focused on **Forex**; includes a mentorship program.
+- The mentorship is an 8-week program emphasizing what most traders ignore: risk management, a written trading plan, and disciplined plan execution.
+- Multi-page static site: homepage plus a dedicated mentorship page; also references a "private channel" section.
 
 ## Brand personality & voice
 
-- Not yet established; only the brand name "AJFunded" is known.
+- Bilingual content: Arabic and English, kept consistent across the site (language switching).
+- Tone: calm, professional, informative — mentorship/education oriented rather than hype-driven.
 
 ## Visual design & UX direction
 
-- Currently a plain HTML file with no confirmed design system (no inferred palette, typography, or component patterns yet).
+- Mentorship page uses separated informational blocks: a description section sits under the "Mentorship" heading, above the duration/sessions cards, styled with thin separator lines and subdued typography for an elegant, clear look.
+- Homepage and mentorship page share consistent section patterns; per-page changes should stay scoped (e.g., mentorship-only sections should not affect the homepage or private-channel visuals).
 
 ## Decisions, constraints & rationale
 
-- Preview initially failed because `package.json` was missing and the HTML file was named `index (1).html`; fixed by creating `package.json`, renaming to `index.html`, and installing dependencies so the preview server can start.
-- User communicates in **Arabic** — responses should be in Arabic.
-- Project is a simple static-site setup; keep dependencies minimal unless the user requests a framework.
+- Program duration standardized to **8 weeks** everywhere (was 12) — homepage and mentorship page.
+- Keep static-site setup with minimal dependencies; no framework unless requested.
+- Preview requires `package.json` and the entry file must be `index.html` (was `index (1).html`) — fixed previously.
+- User communicates in **Arabic** — respond in Arabic.
 
 ## Open questions & assumptions
 
-- Assumption: AJFunded is a trading-funding brand — needs confirmation.
 - No confirmed stack preference yet (static HTML vs. React/Vite) — clarify before adding structure.
-- No content, pages, or features defined beyond the existing single page.
+- Full site scope (pages, features, branding details) still undefined beyond homepage, mentorship page, and private channel.
