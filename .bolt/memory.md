@@ -5,6 +5,7 @@
 - **AJFunded** is a prop-trading/funding brand website focused on **Forex**; includes a private mentorship program.
 - Mentorship covers: real market understanding, developing an independent trading style, risk management, **ICT & CRT models**, and building/executing a clear written trading plan.
 - Multi-page static site: homepage plus a dedicated mentorship page and a "private channel" section.
+- Site is informational/display-oriented; no inherent data-generation yet (no forms capturing leads confirmed).
 
 ## Brand personality & voice
 
@@ -18,13 +19,14 @@
 
 ## Decisions, constraints & rationale
 
-- Mentorship duration: user's latest description text says **12 weeks**, while memory previously recorded a standardization to 8 weeks — the new description was applied as given; duration value needs reconciliation.
-- Keep static-site setup with minimal dependencies; no framework unless requested.
+- **Supabase project provisioned** for the site; verified it currently has **no tables**. No speculative tables created since the site has no defined data needs — awaiting explicit requirements before schema design.
+- Candidate data domains suggested to user (not yet chosen): mentorship leads/interest, contact messages, subscriptions, user accounts.
+- Mentorship duration: user's latest description text says **12 weeks**, while memory previously recorded a standardization to 8 weeks — new description applied as given; needs reconciliation.
+- Keep static-site setup with minimal dependencies; no frontend framework unless requested.
 - Preview requires `package.json` and entry file must be `index.html` (fixed previously).
-- User communicates in **Arabic** — respond in Arabic.
 
 ## Open questions & assumptions
 
+- What data the database should hold (leads, messages, subscriptions, accounts) is unresolved — user asked for a database without specifying content.
 - Program duration conflict (8 vs. 12 weeks) unresolved — confirm the correct figure across all pages.
-- No confirmed stack preference yet (static HTML vs. React/Vite).
-- Full site scope beyond homepage, mentorship page, and private channel still undefined.
+- Full site scope beyond homepage, mentorship page, and private channel still undefined; whether backend features (forms, auth) will be added to the static site is unknown.
